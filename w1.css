@@ -1,0 +1,37 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.main_container{
+    text-align: center;
+    padding: 20px 20px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 5px 5px gray;
+}
+input{
+    border: 1px solid gray;
+    border-radius: 8px;
+    padding: 5px 10px;
+    width: 65%;
+}
+button{
+    background-color: #3498db;
+    border-radius: 8px;
+    padding: 5px 10px;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #2e87c2;
+}
+.weather-box{
+    display: none;
+}
+#temperature{
+    font-size: 32px;
+}
